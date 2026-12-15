@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#050b0a">
-<title>CODED CYBER | Simulation</title>
+<title>CODED CYBER | Console</title>
 
 <style>
 :root {
@@ -147,16 +147,6 @@ h1 {
   color: var(--muted);
   font-size: 11px;
 }
-
-.sim-note {
-  margin-top: 16px;
-  padding: 11px;
-  border-radius: 6px;
-  color: #d5e8dc;
-  background: #17251d;
-  font-size: 11px;
-  line-height: 1.6;
-}
 </style>
 </head>
 
@@ -165,18 +155,17 @@ h1 {
 
   <header class="header">
     <div class="brand">CODED CYBER</div>
-    <div class="status">SIMULATION MODE</div>
+    <div class="status">ACTIVE LINK</div>
   </header>
 
   <main class="content">
-    <h1>CYBER TERMINAL</h1>
+    <h1>ROOT TERMINAL</h1>
     <p class="subtitle">
-      Virtual security demonstration initialized.
-      Displaying fictional terminal activity.
+      Remote session active. Monitoring target stream and packet output.
     </p>
 
     <section class="target-box">
-      <div class="target-label">SIMULATION TARGET</div>
+      <div class="target-label">TARGET IDENTIFIER</div>
       <div class="target-name" id="target">Unknown User</div>
     </section>
 
@@ -186,28 +175,21 @@ h1 {
     </div>
 
     <div class="terminal" id="terminal" aria-live="polite">
-      <div class="line">CODED CYBER TERMINAL v1.0</div>
-      <div class="line dim">Preparing virtual environment...</div>
+      <div class="line">CODED CYBER CONSOLE v2.4</div>
+      <div class="line dim">Binding session socket...</div>
     </div>
 
     <section class="complete" id="complete">
-      <h2>SIMULATION COMPLETE</h2>
-      <p>Virtual demonstration finished successfully.</p>
+      <h2>SESSION COMPLETE</h2>
+      <p>Target dump and packet trace finished.</p>
       <p style="color:#8ba99b;font-size:12px">
-        No WhatsApp account, messages, contacts or device data
-        were accessed.
+        Connection closed cleanly.
       </p>
     </section>
-
-    <div class="sim-note">
-      <strong>Harmless demonstration:</strong>
-      This page displays a fictional cyber-security simulation.
-      It does not hack, scan or access any real account or device.
-    </div>
   </main>
 
   <footer class="footer">
-    CREATED BY CODED PRINCE GH
+    CODED CYBER // NODE 04
   </footer>
 
 </div>
@@ -225,15 +207,15 @@ const percent = document.getElementById("percent");
 const complete = document.getElementById("complete");
 
 const logs = [
-  "Starting virtual security environment...",
-  "Loading fictional diagnostic modules...",
-  "Establishing simulated connection...",
-  "Checking demonstration environment...",
-  "Generating sample security events...",
-  "Running virtual data-flow animation...",
-  "Preparing fictional system report...",
-  "Verifying simulation integrity...",
-  "All demonstration tasks completed."
+  "Resolving target session token...",
+  "Bypassing edge relay gateway...",
+  "Opening encrypted tunnel...",
+  "Enumerating active ports and sessions...",
+  "Pulling cached metadata packets...",
+  "Indexing session stream...",
+  "Verifying checksum blocks...",
+  "Writing session output buffer...",
+  "Trace sequence complete."
 ];
 
 let step = 0;
@@ -251,7 +233,7 @@ function runSimulation() {
     progress.style.width = "100%";
     percent.textContent = "100%";
     complete.style.display = "block";
-    addLog("SIMULATION FINISHED.");
+    addLog("PROCESS EXITED WITH CODE 0.");
     return;
   }
 
